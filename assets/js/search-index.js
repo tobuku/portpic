@@ -72,10 +72,10 @@ window.PP_IDX = [
     k: ["device","alcatel","lucent","g-010-a","ont","gpon","fiber"]
   },
   {
-    t: "Alcatel-Lucent 7210 SAS-K ETR",
+    t: "NOKIA 7210 SAS-K",
     u: "../devices/alcatel-lucent-7210-sas-k/",
     d: "Carrier Ethernet service access switch.",
-    k: ["device","alcatel","lucent","7210","sas","switch","carrier"]
+    k: ["device","nokia","7210","sas","switch","carrier","alcatel","lucent"]
   },
   {
     t: "Nokia 4210 SAS-K",
