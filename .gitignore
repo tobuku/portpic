@@ -1,6 +1,17 @@
-# Claude Code — keep local, never publish
+# Claude Code  keep local, never publish
 CLAUDE.md
 CLAUDE.local.md
 
-# GSC credentials — never commit
+# GSC credentials  never commit
 .gsc-credentials/
+
+# Added by web-dev department
+# Claude Code
+.claude/
+# Credentials
+.env
+.env.*
+credentials.json
+token.json
+*.pem
+*.key
