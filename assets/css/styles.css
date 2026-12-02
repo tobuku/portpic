@@ -264,6 +264,7 @@ h1{font-size:44px;line-height:1.05;margin:10px 0 10px;color:var(--text)}
 .aff-item:hover .aff-item-cta{
   opacity:1;
 }
+.aff-disclosure{font-size:13px;color:var(--muted);margin-top:10px;padding-top:10px;border-top:1px solid var(--line);line-height:1.5}
 /* Category accent variants */
 .aff-item[data-type="cable"]{border-left-color:#1897dc}
 .aff-item[data-type="adapter"]{border-left-color:#f1731d}
